@@ -123,7 +123,7 @@ It performs:
 
 ### Workflow Result
 
-![GitHub Actions Validation](./assets/cicd-github-validate.png)
+![GitHub Actions Validation](./assets/cicd-github-validate(.png).png)
 
 ---
 
@@ -140,7 +140,7 @@ The OpenShift Pipeline executes the following tasks:
 
 ### Successful Pipeline Run
 
-![Pipeline Success](./assets/oc-pipelines-oc-greeen.png)
+![Pipeline Success](./assets/oc-pipelines-oc-green.png)
 
 ---
 
